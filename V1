@@ -1,0 +1,26 @@
+import random
+armor_piercing_round = True
+HEAT_round = False
+#choose ammo type and random results depending on enemy tank
+Player_HP = 100
+Enemy_HP = 100
+#enemy shoot back, and lose hp (wip)
+angle_guess = int(input("what angle?"))
+angle_is = random.randint(20,170)
+shot = random.randint(1,10)
+print(shot)
+print(angle_is)
+angle_guess = int(input("what angle?"))
+if angle_guess == angle_is:
+    shot += 1
+elif angle_guess >= angle_is:
+    shot -= 1
+    ("close")
+else:
+    shot -= 4
+    ("meh")
+print(shot)
+if shot >= 5:
+    print("hit")
+else:
+    print("miss")
